@@ -2,38 +2,8 @@
 
 **_"Powered by Argent Energy"_**
 
-Argent Axe is an Axe powered by Argent. 
+Argent Tools are tools powered by Argent Energies. 
 
 **Recipe**
 
-![](https://i.imgur.com/F8aekkx.png)
-
-### Argent Hoe 
-
-**_"Powered by Argent Energy"_**
-
-Argent Hoe is a Hoe powered by Argent. 
-
-**Recipe**
-
-![](https://i.imgur.com/F8aekkx.png)
-
-### Argent Pickaxe 
-
-**_"Powered by Argent Energy"_**
-
-Argent Pickaxe is a Pickaxe powered by Argent. 
-
-**Recipe**
-
-![](https://i.imgur.com/F8aekkx.png)
-
-### Argent Shovel 
-
-**_"Powered by Argent Energy"_**
-
-Argent Shovel is a Shovel powered by Argent. 
-
-**Recipe**
-
-![](https://i.imgur.com/F8aekkx.png)
+![](https://i.imgur.com/B2nTVoR.png)![](https://i.imgur.com/Trfnjfm.png)![](https://i.imgur.com/dODkAux.png)![](https://i.imgur.com/qXJVRXr.png)
