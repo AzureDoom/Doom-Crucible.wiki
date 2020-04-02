@@ -1,5 +1,5 @@
 ### Getting Started  
-* [Argent Engery](ArgentEngery)
+* [Argent Energy](ArgentEnergy)
 * [Tools](Tools)
 * [Weapons](Weapons)
 * [Armor](Armor-Up)
