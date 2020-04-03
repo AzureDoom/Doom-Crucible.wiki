@@ -1,29 +1,120 @@
 ### Doom Armor
 
+![](https://i.imgur.com/fwkvZPC.png)
+
 **_"The armor fitting a Demon slayer."_**
 
 The Armor fitting only for the slayer.
 
-**Recipe**
+<details><summary>Recipe</summary>
 
-![](https://i.imgur.com/PKsDLEZ.png)![](https://i.imgur.com/6aeKSPK.png)![](https://i.imgur.com/2cGtVE6.png)![](https://i.imgur.com/lteX7LG.png)
+![DoomHead](https://i.imgur.com/PKsDLEZ.png)![DoomChest](https://i.imgur.com/6aeKSPK.png)![DoomLegs](https://i.imgur.com/2cGtVE6.png)![DoomBoots](https://i.imgur.com/lteX7LG.png)</details>
 
 ### Praetor Armor
+
+![](https://i.imgur.com/NfDiowp.png)
 
 **_"Crafted by the Wretch for the Doom Slayers Conquest of Hell."_**
 
 The Slayers Praetor Armor was crafted in during his time in Hell, where he earned the title The Doom Slayer.
 
-**Recipe**
+<details><summary>Recipe</summary>
 
-![](https://i.imgur.com/LULtdLe.png)![](https://i.imgur.com/u8XeHc7.png)![](https://i.imgur.com/zf27dew.png)![](https://i.imgur.com/0SNu9am.png)
+![PraetorHead](https://i.imgur.com/LULtdLe.png)![PraetorChest](https://i.imgur.com/u8XeHc7.png)![PraetorLegs](https://i.imgur.com/zf27dew.png)![PraetorBoots](https://i.imgur.com/0SNu9am.png)</details>
 
 ### Classic Doom Armor
+
+![](https://i.imgur.com/CJoqJuC.png)
 
 **_"The armor of a time long since past."_**
 
 The Armor of the Doom Marine from the first 2 games.
 
-**Recipe**
+<details><summary>Recipe</summary>
 
-![](https://i.imgur.com/HpXustq.png)![](https://i.imgur.com/Zz7iR5x.png)![](https://i.imgur.com/WKLCXOL.png)![](https://i.imgur.com/UXXKLe6.png)
+![ClassicHead](https://i.imgur.com/HpXustq.png)![ClassicChest](https://i.imgur.com/Zz7iR5x.png)![ClassicLegs](https://i.imgur.com/WKLCXOL.png)![ClassicBoots](https://i.imgur.com/UXXKLe6.png)
+
+</details>
+
+### Astro Doom Armor
+
+![](https://i.imgur.com/AtXVkI4.png)
+
+**_"The armor fitting a Demon slayer."_**
+
+The Armor fitting only for the slayer.
+
+<details><summary>Recipe</summary>
+
+![AstroHead](https://i.imgur.com/asksLGT.png)![AstroChest](https://i.imgur.com/zgIEcvl.png)![AstroLegs](https://i.imgur.com/NzXAYJs.png)![AstroBoots](https://i.imgur.com/YI0odXg.png)
+</details>
+
+### Crimson Doom Armor
+
+**_"The armor fitting a Demon slayer."_**
+
+The Armor fitting only for the slayer.
+
+<details><summary>Recipe</summary>
+
+</details>
+
+### Midnight Doom Armor
+
+**_"The armor fitting a Demon slayer."_**
+
+The Armor fitting only for the slayer.
+
+<details><summary>Recipe</summary>
+
+</details>
+
+### Demonic Doom Armor
+
+**_"Built from the bodies of the fallen Hell spawn around you."_**
+
+This Armor burns with the power of the Demons you have slaughtered.
+
+<details><summary>Recipe</summary>
+
+</details>
+
+### Sentinel Doom Armor
+
+**_"From the time of the Night Sentinels."_**
+
+This Armor was forged by the Night Sentinels for the Doom Slayer.
+
+<details><summary>Recipe</summary>
+
+</details>
+
+### Ember Doom Armor
+
+**_"Your rage burns everything."_**
+
+This Armor burns like your eternal fury.
+
+<details><summary>Recipe</summary>
+
+</details>
+
+### Zombie Doom Armor
+
+**_"Even Death can not hold back the Slayer from fury."_**
+
+Not even death will stop the Slayer.
+
+<details><summary>Recipe</summary>
+
+</details>
+
+### Doomicorn Doom Armor
+
+**_"My Little Doom Slayer, Anger is Magic."_**
+
+Gallop into battle as the DOOMicorn.
+
+<details><summary>Recipe</summary>
+
+</details>
