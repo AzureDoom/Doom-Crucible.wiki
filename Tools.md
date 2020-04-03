@@ -1,9 +1,43 @@
 ### Argent Axe 
 
+![](https://i.imgur.com/RGN5tYx.png)
+
 **_"Powered by Argent Energy"_**
 
-Argent Tools are tools powered by Argent Energies. 
+<details><summary>Recipe</summary>
 
-**Recipe**
+![](https://i.imgur.com/dODkAux.png)
+</details>
 
-![](https://i.imgur.com/B2nTVoR.png)![](https://i.imgur.com/Trfnjfm.png)![](https://i.imgur.com/dODkAux.png)![](https://i.imgur.com/qXJVRXr.png)
+### Argent Shovel
+
+![](https://i.imgur.com/n4BUVW5.png)
+
+**_"Powered by Argent Energy"_**
+
+<details><summary>Recipe</summary>
+
+![](https://i.imgur.com/B2nTVoR.png)
+</details>
+
+### Argent Pickaxe 
+
+![](https://i.imgur.com/fJn44ah.png)
+
+**_"Powered by Argent Energy"_**
+
+<details><summary>Recipe</summary>
+
+![](https://i.imgur.com/Trfnjfm.png)
+</details>
+
+### Argent Hoe
+
+![](https://i.imgur.com/6NsfcQA.png)
+
+**_"Powered by Argent Energy"_**
+
+<details><summary>Recipe</summary>
+
+![](https://i.imgur.com/qXJVRXr.png)
+</details>
