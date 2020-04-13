@@ -59,6 +59,7 @@ The Armor fitting only for the slayer.
 
 <details><summary>Recipe</summary>
 
+![CrimHead](https://i.imgur.com/MTl9KSQ.png)![CrimChest](https://i.imgur.com/LOYgMK8.png)![CrimLegs](https://i.imgur.com/kxIPdT6.png)![CrimBoots](https://i.imgur.com/mHIWoI0.png)
 </details>
 
 ### Midnight Doom Armor
@@ -71,6 +72,7 @@ The Armor fitting only for the slayer.
 
 <details><summary>Recipe</summary>
 
+![MidnightHead](https://i.imgur.com/uxABR54.png)![MidnightChest](https://i.imgur.com/BwjBr4I.png)![MidnightLegs](https://i.imgur.com/K5bd5SZ.png)![MidnightBoots](https://i.imgur.com/rjzR0zd.png)
 </details>
 
 ### Demonic Doom Armor
@@ -81,6 +83,7 @@ This Armor burns with the power of the Demons you have slaughtered.
 
 <details><summary>Recipe</summary>
 
+![DemonicHead]()![DemonicChest]()![DemonicLegs]()![DemonicBoots]()
 </details>
 
 ### Sentinel Doom Armor
@@ -91,6 +94,7 @@ This Armor was forged by the Night Sentinels for the Doom Slayer.
 
 <details><summary>Recipe</summary>
 
+![SentinelHead]()![SentinelChest]()![SentinelLegs]()![SentinelBoots]()
 </details>
 
 ### Ember Doom Armor
@@ -101,6 +105,7 @@ This Armor burns like your eternal fury.
 
 <details><summary>Recipe</summary>
 
+![EmberHead]()![EmberChest]()![EmberLegs]()![EmberBoots]()
 </details>
 
 ### Zombie Doom Armor
@@ -111,6 +116,7 @@ Not even death will stop the Slayer.
 
 <details><summary>Recipe</summary>
 
+![ZombieHead]()![ZombieChest]()![ZombieLegs]()![ZombieBoots]()
 </details>
 
 ### Doomicorn Doom Armor
@@ -121,4 +127,5 @@ Gallop into battle as the DOOMicorn.
 
 <details><summary>Recipe</summary>
 
+![DoomicornHead]()![DoomicornChest]()![DoomicornLegs]()![DoomicornBoots]()
 </details>
