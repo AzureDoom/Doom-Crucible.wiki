@@ -51,6 +51,8 @@ The Armor fitting only for the slayer.
 
 ### Crimson Doom Armor
 
+![](https://i.imgur.com/cXHQMqp.png)
+
 **_"The armor fitting a Demon slayer."_**
 
 The Armor fitting only for the slayer.
@@ -60,6 +62,8 @@ The Armor fitting only for the slayer.
 </details>
 
 ### Midnight Doom Armor
+
+![](https://i.imgur.com/hUAMGRG.png)
 
 **_"The armor fitting a Demon slayer."_**
 
