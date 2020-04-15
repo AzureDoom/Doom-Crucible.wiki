@@ -118,7 +118,7 @@ This Armor burns like your eternal fury.
 
 ![]()
 
-**_"Even Death can not hold back the Slayer from fury."_**
+**_"Even Death can not hold back the Slayer."_**
 
 Not even death will stop the Slayer.
 
