@@ -77,16 +77,20 @@ The Armor fitting only for the slayer.
 
 ### Demonic Doom Armor
 
+![](https://i.imgur.com/GLVSuKo.png)
+
 **_"Built from the bodies of the fallen Hell spawn around you."_**
 
 This Armor burns with the power of the Demons you have slaughtered.
 
 <details><summary>Recipe</summary>
 
-![DemonicHead]()![DemonicChest]()![DemonicLegs]()![DemonicBoots]()
+![DemonicHead](https://i.imgur.com/PQKkS1k.png)![DemonicChest](https://i.imgur.com/9O98bNh.png)![DemonicLegs](https://i.imgur.com/Nvceh6D.png)![DemonicBoots](https://i.imgur.com/NyrFh4Q.png)
 </details>
 
 ### Sentinel Doom Armor
+
+![]()
 
 **_"From the time of the Night Sentinels."_**
 
@@ -99,6 +103,8 @@ This Armor was forged by the Night Sentinels for the Doom Slayer.
 
 ### Ember Doom Armor
 
+![]()
+
 **_"Your rage burns everything."_**
 
 This Armor burns like your eternal fury.
@@ -110,6 +116,8 @@ This Armor burns like your eternal fury.
 
 ### Zombie Doom Armor
 
+![]()
+
 **_"Even Death can not hold back the Slayer from fury."_**
 
 Not even death will stop the Slayer.
@@ -120,6 +128,8 @@ Not even death will stop the Slayer.
 </details>
 
 ### Doomicorn Doom Armor
+
+![]()
 
 **_"My Little Doom Slayer, Anger is Magic."_**
 
