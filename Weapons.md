@@ -26,7 +26,7 @@ This blade was crafted for the Doom Slayer and is the only weapon that can kill 
 
 ### Expired Marauder Argent Axe
 
-![MarauderArgentAxeClosed]()
+![MarauderArgentAxeClosed](https://i.imgur.com/33gesUF.png)
 
 **_"Expired but holds tremendous potential."_**
 
@@ -34,12 +34,12 @@ This Marauder Argent Axe is expired. It is powered by Argent and the metals of t
 
 <details><summary>Recipe</summary>
 
-![]()
+![](https://i.imgur.com/bXfYpvt.png)
 </details>
 
 ### Marauder Argent Axe
 
-![AxeOpen]()
+![AxeOpen](https://i.imgur.com/NgxkkjO.png)
 
 **_"The Marauder Argent Axe of the corrupted Night Sentinels given the title of Marauder."_**
 
@@ -49,5 +49,5 @@ The Marauder Argent Axe was wield by the Marauders in their war against the Slay
 
 <details><summary>Recipe</summary>
 
-![]()
+![](https://i.imgur.com/Gr3NgV2.png)
 </details>
