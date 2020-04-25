@@ -23,3 +23,31 @@ This blade was crafted for the Doom Slayer and is the only weapon that can kill 
 
 ![](https://i.imgur.com/b2hPqaz.png)
 </details>
+
+### Expired Marauder Argent Axe
+
+![MarauderArgentAxeClosed]()
+
+**_"Expired but holds tremendous potential."_**
+
+This Marauder Argent Axe is expired. It is powered by Argent and the metals of the Nether to gain it's true powered form. 
+
+<details><summary>Recipe</summary>
+
+![]()
+</details>
+
+### Marauder Argent Axe
+
+![AxeOpen]()
+
+**_"The Marauder Argent Axe of the corrupted Night Sentinels given the title of Marauder."_**
+
+**_"You were never one of us. You were nothing but a usurper, a false idol. My eyes have been opened."_**
+
+The Marauder Argent Axe was wield by the Marauders in their war against the Slayer.
+
+<details><summary>Recipe</summary>
+
+![]()
+</details>
