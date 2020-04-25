@@ -90,7 +90,7 @@ This Armor burns with the power of the Demons you have slaughtered.
 
 ### Sentinel Doom Armor
 
-![]()
+![](https://i.imgur.com/ls7w8Zz.png)
 
 **_"From the time of the Night Sentinels."_**
 
@@ -98,7 +98,7 @@ This Armor was forged by the Night Sentinels for the Doom Slayer.
 
 <details><summary>Recipe</summary>
 
-![SentinelHead]()![SentinelChest]()![SentinelLegs]()![SentinelBoots]()
+![SentinelHead](https://i.imgur.com/a6Kc5nI.png)![SentinelChest](https://i.imgur.com/i5u7DpA.png)![SentinelLegs](https://i.imgur.com/5MkUQ8Z.png)![SentinelBoots](https://i.imgur.com/qzIqOdl.png)
 </details>
 
 ### Ember Doom Armor
