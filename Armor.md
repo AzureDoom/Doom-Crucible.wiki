@@ -111,7 +111,7 @@ This Armor burns like your eternal fury.
 
 <details><summary>Recipe</summary>
 
-![EmberHead]()![EmberChest]()![EmberLegs]()![EmberBoots]()
+![EmberHead](https://i.imgur.com/zacpaTZ.png)![EmberChest](https://i.imgur.com/vS3l0jC.png)![EmberLegs](https://i.imgur.com/0SvlVwc.png)![EmberBoots](https://i.imgur.com/7QfJa2D.png)
 </details>
 
 ### Zombie Doom Armor
@@ -124,7 +124,7 @@ Not even death will stop the Slayer.
 
 <details><summary>Recipe</summary>
 
-![ZombieHead]()![ZombieChest]()![ZombieLegs]()![ZombieBoots]()
+![ZombieHead](https://i.imgur.com/0vI851L.png)![ZombieChest](https://i.imgur.com/wuNSO4Q.png)![ZombieLegs](https://i.imgur.com/5Da3qXU.png)![ZombieBoots](https://i.imgur.com/sdCIt4s.png)
 </details>
 
 ### Doomicorn Doom Armor
@@ -137,7 +137,7 @@ Gallop into battle as the DOOMicorn.
 
 <details><summary>Recipe</summary>
 
-![DoomicornHead]()![DoomicornChest]()![DoomicornLegs]()![DoomicornBoots]()
+![DoomicornHead](https://i.imgur.com/D2wNXVH.png)![DoomicornChest](https://i.imgur.com/iRDnqN8.png)![DoomicornLegs](https://i.imgur.com/6ut8H1p.png)![DoomicornBoots](https://i.imgur.com/JwK2HC2.png)
 </details>
 
 ### Nightmare Doom Armor
@@ -150,7 +150,7 @@ The dark and twisted version of the DOOMicorn.
 
 <details><summary>Recipe</summary>
 
-![NightmareHead]()![NightmareChest]()![NightmareLegs]()![NightmareBoots]()
+![NightmareHead](https://i.imgur.com/UOx0Pe7.png)![NightmareChest](https://i.imgur.com/wbsROQo.png)![NightmareLegs](https://i.imgur.com/EYNWtFg.png)![NightmareBoots](https://i.imgur.com/KSjNDJY.png)
 </details>
 
 ### Purple Pony Doom Armor
@@ -163,7 +163,7 @@ A purple version of the DOOMicorn.
 
 <details><summary>Recipe</summary>
 
-![PurpleHead]()![PurpleChest]()![PurpleLegs]()![PurpleBoots]()
+![PurpleHead](https://i.imgur.com/BRKfER5.png)![PurpleChest](https://i.imgur.com/uwl7xUI.png)![PurpleLegs](https://i.imgur.com/GURca2m.png)![PurpleBoots](https://i.imgur.com/DIHVekw.png)
 </details>
 
 ### Phobos Doom Armor
@@ -176,5 +176,5 @@ Only given those that process the will and might of a true Slayer.
 
 <details><summary>Recipe</summary>
 
-![PhobosHead]()![PhobosChest]()![PhobosLegs]()![PhobosBoots]()
+![PhobosHead](https://i.imgur.com/yAQObWt.png)![PhobosChest](https://i.imgur.com/ajOSm0G.png)![PhobosLegs](https://i.imgur.com/qcDita6.png)![PhobosBoots](https://i.imgur.com/Q9dQ4pE.png)
 </details>
