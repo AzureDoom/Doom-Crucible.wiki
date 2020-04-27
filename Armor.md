@@ -103,7 +103,7 @@ This Armor was forged by the Night Sentinels for the Doom Slayer.
 
 ### Ember Doom Armor
 
-![]()
+![](https://i.imgur.com/JZf1I1b.png)
 
 **_"Your rage burns everything."_**
 
@@ -116,7 +116,7 @@ This Armor burns like your eternal fury.
 
 ### Zombie Doom Armor
 
-![]()
+![](https://i.imgur.com/R4uzrkJ.png)
 
 **_"Even Death can not hold back the Slayer."_**
 
@@ -129,7 +129,7 @@ Not even death will stop the Slayer.
 
 ### Doomicorn Doom Armor
 
-![]()
+![](https://i.imgur.com/KMVQhl1.png)
 
 **_"My Little Doom Slayer, Anger is Magic."_**
 
@@ -138,4 +138,43 @@ Gallop into battle as the DOOMicorn.
 <details><summary>Recipe</summary>
 
 ![DoomicornHead]()![DoomicornChest]()![DoomicornLegs]()![DoomicornBoots]()
+</details>
+
+### Nightmare Doom Armor
+
+![](https://i.imgur.com/9XX8WAx.png)
+
+**_"My Little Doom Slayer, Anger is Magic."_**
+
+The dark and twisted version of the DOOMicorn.
+
+<details><summary>Recipe</summary>
+
+![NightmareHead]()![NightmareChest]()![NightmareLegs]()![NightmareBoots]()
+</details>
+
+### Purple Pony Doom Armor
+
+![](https://i.imgur.com/ydb7qjv.png)
+
+**_"My Little Doom Slayer, Anger is Magic."_**
+
+A purple version of the DOOMicorn.
+
+<details><summary>Recipe</summary>
+
+![PurpleHead]()![PurpleChest]()![PurpleLegs]()![PurpleBoots]()
+</details>
+
+### Phobos Doom Armor
+
+![](https://i.imgur.com/JXDfoHn.png)
+
+**_"Only given those that process the will and might of a true Slayer."_**
+
+Only given those that process the will and might of a true Slayer.
+
+<details><summary>Recipe</summary>
+
+![PhobosHead]()![PhobosChest]()![PhobosLegs]()![PhobosBoots]()
 </details>
