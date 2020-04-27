@@ -1,3 +1,14 @@
+### Argent Sword
+
+![ArgentSword](https://i.imgur.com/t8n0eFQ.png)
+
+"Powered by Argent Energy"
+
+<details><summary>Recipe</summary>
+
+![](https://i.imgur.com/RINAz7A.png)
+</details>
+
 ### Expired Crucible Sword
 
 ![CrucibleClosed](https://i.imgur.com/nZs959s.png)
