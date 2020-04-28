@@ -8,7 +8,7 @@ The Armor fitting only for the slayer.
 
 <details><summary>Recipe</summary>
 
-![DoomHead](https://i.imgur.com/PKsDLEZ.png)![DoomChest](https://i.imgur.com/6aeKSPK.png)![DoomLegs](https://i.imgur.com/2cGtVE6.png)![DoomBoots](https://i.imgur.com/lteX7LG.png)</details>
+![DoomHead](https://i.imgur.com/9hofcpF.png)![DoomChest](https://i.imgur.com/2kCgSij.png)![DoomLegs](https://i.imgur.com/bYiCXXF.png)![DoomBoots](https://i.imgur.com/oGX4LOr.png)</details>
 
 ### Praetor Armor
 
@@ -20,7 +20,7 @@ The Slayers Praetor Armor was crafted in during his time in the Nether, where he
 
 <details><summary>Recipe</summary>
 
-![PraetorHead](https://i.imgur.com/LULtdLe.png)![PraetorChest](https://i.imgur.com/u8XeHc7.png)![PraetorLegs](https://i.imgur.com/zf27dew.png)![PraetorBoots](https://i.imgur.com/0SNu9am.png)</details>
+![PraetorHead](https://i.imgur.com/626a4RP.png)![PraetorChest](https://i.imgur.com/zUEZnr4.png)![PraetorLegs](https://i.imgur.com/FBAYtY7.png)![PraetorBoots](https://i.imgur.com/y2zwHLR.png)</details>
 
 ### Classic Doom Armor
 
@@ -32,7 +32,7 @@ The Armor of the Doom Marine from the first 2 games.
 
 <details><summary>Recipe</summary>
 
-![ClassicHead](https://i.imgur.com/HpXustq.png)![ClassicChest](https://i.imgur.com/Zz7iR5x.png)![ClassicLegs](https://i.imgur.com/WKLCXOL.png)![ClassicBoots](https://i.imgur.com/UXXKLe6.png)
+![ClassicHead](https://i.imgur.com/VFkx1Sl.png)![ClassicChest](https://i.imgur.com/fU6BQEJ.png)![ClassicLegs](https://i.imgur.com/GLGGXxI.png)![ClassicBoots](https://i.imgur.com/Uk1eFLO.png)
 
 </details>
 
@@ -46,7 +46,7 @@ This armor is brimming with the power that you unlocked in your travels.
 
 <details><summary>Recipe</summary>
 
-![AstroHead](https://i.imgur.com/asksLGT.png)![AstroChest](https://i.imgur.com/zgIEcvl.png)![AstroLegs](https://i.imgur.com/NzXAYJs.png)![AstroBoots](https://i.imgur.com/YI0odXg.png)
+![AstroHead](https://i.imgur.com/r0ZX51D.png)![AstroChest](https://i.imgur.com/KRzB8o5.png)![AstroLegs](https://i.imgur.com/f2cBy7n.png)![AstroBoots](https://i.imgur.com/6Ncf1V6.png)
 </details>
 
 ### Crimson Doom Armor
@@ -59,7 +59,7 @@ Fulled with the full memories of your past, your rage is burning hot.
 
 <details><summary>Recipe</summary>
 
-![CrimHead](https://i.imgur.com/MTl9KSQ.png)![CrimChest](https://i.imgur.com/LOYgMK8.png)![CrimLegs](https://i.imgur.com/kxIPdT6.png)![CrimBoots](https://i.imgur.com/mHIWoI0.png)
+![CrimHead](https://i.imgur.com/R4xH8Hn.png)![CrimChest](https://i.imgur.com/PnmI3PA.png)![CrimLegs](https://i.imgur.com/7MZWYoa.png)![CrimBoots](https://i.imgur.com/KxomFkY.png)
 </details>
 
 ### Midnight Doom Armor
@@ -72,7 +72,7 @@ After an epic batte with the Icon of Herobrine, this armor has proven to be trul
 
 <details><summary>Recipe</summary>
 
-![MidnightHead](https://i.imgur.com/uxABR54.png)![MidnightChest](https://i.imgur.com/BwjBr4I.png)![MidnightLegs](https://i.imgur.com/K5bd5SZ.png)![MidnightBoots](https://i.imgur.com/rjzR0zd.png)
+![MidnightHead](https://i.imgur.com/MJna3gc.png)![MidnightChest](https://i.imgur.com/7Wz6Rw4.png)![MidnightLegs](https://i.imgur.com/9kklZu6.png)![MidnightBoots](https://i.imgur.com/FvI675c.png)
 </details>
 
 ### Demonic Doom Armor
@@ -85,7 +85,7 @@ This Armor burns with the power of the Demons you have slaughtered.
 
 <details><summary>Recipe</summary>
 
-![DemonicHead](https://i.imgur.com/PQKkS1k.png)![DemonicChest](https://i.imgur.com/9O98bNh.png)![DemonicLegs](https://i.imgur.com/Nvceh6D.png)![DemonicBoots](https://i.imgur.com/NyrFh4Q.png)
+![DemonicHead](https://i.imgur.com/WG5j9ZS.png)![DemonicChest](https://i.imgur.com/yWF0pfD.png)![DemonicLegs](https://i.imgur.com/n4cNxxM.png)![DemonicBoots](https://i.imgur.com/fadOpMV.png)
 </details>
 
 ### Sentinel Doom Armor
@@ -98,7 +98,7 @@ This Armor was forged by the Night Sentinels for the Doom Slayer.
 
 <details><summary>Recipe</summary>
 
-![SentinelHead](https://i.imgur.com/a6Kc5nI.png)![SentinelChest](https://i.imgur.com/i5u7DpA.png)![SentinelLegs](https://i.imgur.com/5MkUQ8Z.png)![SentinelBoots](https://i.imgur.com/qzIqOdl.png)
+![SentinelHead](https://i.imgur.com/6pONcWN.png)![SentinelChest](https://i.imgur.com/uF8j9LF.png)![SentinelLegs](https://i.imgur.com/thcRW69.png)![SentinelBoots](https://i.imgur.com/dLvwDpa.png)
 </details>
 
 ### Ember Doom Armor
@@ -111,7 +111,7 @@ This Armor burns like your eternal fury.
 
 <details><summary>Recipe</summary>
 
-![EmberHead](https://i.imgur.com/zacpaTZ.png)![EmberChest](https://i.imgur.com/vS3l0jC.png)![EmberLegs](https://i.imgur.com/0SvlVwc.png)![EmberBoots](https://i.imgur.com/7QfJa2D.png)
+![EmberHead](https://i.imgur.com/fKPSEQ1.png)![EmberChest](https://i.imgur.com/u0awRc2.png)![EmberLegs](https://i.imgur.com/uqeVoax.png)![EmberBoots](https://i.imgur.com/ogOn8h5.png)
 </details>
 
 ### Zombie Doom Armor
@@ -124,7 +124,7 @@ Not even death will stop the Slayer.
 
 <details><summary>Recipe</summary>
 
-![ZombieHead](https://i.imgur.com/0vI851L.png)![ZombieChest](https://i.imgur.com/wuNSO4Q.png)![ZombieLegs](https://i.imgur.com/5Da3qXU.png)![ZombieBoots](https://i.imgur.com/sdCIt4s.png)
+![ZombieHead](https://i.imgur.com/w0lxFdU.png)![ZombieChest](https://i.imgur.com/F0V8DEx.png)![ZombieLegs](https://i.imgur.com/HYKBL3c.png)![ZombieBoots](https://i.imgur.com/c17NrVi.png)
 </details>
 
 ### Doomicorn Doom Armor
@@ -137,7 +137,7 @@ Gallop into battle as the DOOMicorn.
 
 <details><summary>Recipe</summary>
 
-![DoomicornHead](https://i.imgur.com/D2wNXVH.png)![DoomicornChest](https://i.imgur.com/iRDnqN8.png)![DoomicornLegs](https://i.imgur.com/6ut8H1p.png)![DoomicornBoots](https://i.imgur.com/JwK2HC2.png)
+![DoomicornHead](https://i.imgur.com/VwURWi0.png)![DoomicornChest](https://i.imgur.com/DGuf3yW.png)![DoomicornLegs](https://i.imgur.com/K5cOobD.png)![DoomicornBoots](https://i.imgur.com/qmP7SsU.png)
 </details>
 
 ### Nightmare Doom Armor
@@ -150,7 +150,7 @@ The dark and twisted version of the DOOMicorn.
 
 <details><summary>Recipe</summary>
 
-![NightmareHead](https://i.imgur.com/UOx0Pe7.png)![NightmareChest](https://i.imgur.com/wbsROQo.png)![NightmareLegs](https://i.imgur.com/EYNWtFg.png)![NightmareBoots](https://i.imgur.com/KSjNDJY.png)
+![NightmareHead](https://i.imgur.com/o7eFPnO.png)![NightmareChest](https://i.imgur.com/t6Rlhb2.png)![NightmareLegs](https://i.imgur.com/I2f3ioU.png)![NightmareBoots](https://i.imgur.com/MJchTza.png)
 </details>
 
 ### Purple Pony Doom Armor
@@ -163,7 +163,7 @@ A purple version of the DOOMicorn.
 
 <details><summary>Recipe</summary>
 
-![PurpleHead](https://i.imgur.com/BRKfER5.png)![PurpleChest](https://i.imgur.com/uwl7xUI.png)![PurpleLegs](https://i.imgur.com/GURca2m.png)![PurpleBoots](https://i.imgur.com/DIHVekw.png)
+![PurpleHead](https://i.imgur.com/GbA41Ie.png)![PurpleChest](https://i.imgur.com/FHLjZOc.png)![PurpleLegs](https://i.imgur.com/ygg9dtA.png)![PurpleBoots](https://i.imgur.com/PSPGatE.png)
 </details>
 
 ### Phobos Doom Armor
@@ -176,5 +176,5 @@ Only given those that process the will and might of a true Slayer.
 
 <details><summary>Recipe</summary>
 
-![PhobosHead](https://i.imgur.com/yAQObWt.png)![PhobosChest](https://i.imgur.com/ajOSm0G.png)![PhobosLegs](https://i.imgur.com/qcDita6.png)![PhobosBoots](https://i.imgur.com/Q9dQ4pE.png)
+![PhobosHead](https://i.imgur.com/REvNfDh.png)![PhobosChest](https://i.imgur.com/eBeUuvf.png)![PhobosLegs](https://i.imgur.com/kx2dKxK.png)![PhobosBoots](https://i.imgur.com/1l65alC.png)
 </details>
