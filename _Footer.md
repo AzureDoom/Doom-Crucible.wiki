@@ -1,1 +1,2 @@
-<a href="https://discord.gg/4vEKxfK" rel="some text">![Foo](https://lh3.googleusercontent.com/proxy/2qBpYoT8-G8CYtCtM4Bhku05Pfoh0tGhBfZ5-OPk3J-5ibFwhf6VvvNZfNvjEMfSr9kg2T6j_qE4RPsvH_cO5Yt_u63p-yRFOog5bfuoCJXCmLr3uo3wvZIsHIIVQD3FYTdsIx4hm8k)</a> <a href="https://www.patreon.com/join/azurezdoom" rel="some text">![Foo](https://c5.patreon.com/external/logo/become_a_patron_button.png)</a>
+<a href="https://discord.gg/4vEKxfK" rel="some text"><img src="https://discordapp.com/assets/94db9c3c1eba8a38a1fcf4f223294185.png" alt="alt text" width="217" height="65"></a> 
+<a href="https://www.patreon.com/join/azurezdoom" rel="some text">![Foo](https://c5.patreon.com/external/logo/become_a_patron_button.png)</a>
