@@ -40,9 +40,9 @@ The Armor of the Doom Marine from the first 2 games.
 
 ![](https://i.imgur.com/AtXVkI4.png)
 
-**_"The armor fitting a Demon slayer."_**
+**_"This armor is brimming with the power."_**
 
-The Armor fitting only for the slayer.
+This armor is brimming with the power that you unlocked in your travels.
 
 <details><summary>Recipe</summary>
 
