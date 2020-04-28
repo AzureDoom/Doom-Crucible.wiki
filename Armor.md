@@ -53,9 +53,9 @@ This armor is brimming with the power that you unlocked in your travels.
 
 ![](https://i.imgur.com/cXHQMqp.png)
 
-**_"The armor fitting a Demon slayer."_**
+**_"You are one with your past and your rage is red hot now."_**
 
-The Armor fitting only for the slayer.
+Fulled with the full memories of your past, your rage is burning hot.
 
 <details><summary>Recipe</summary>
 
@@ -66,9 +66,9 @@ The Armor fitting only for the slayer.
 
 ![](https://i.imgur.com/hUAMGRG.png)
 
-**_"The armor fitting a Demon slayer."_**
+**_"You are covered in the ashes of the great Icon of Herobrine."_**
 
-The Armor fitting only for the slayer.
+After an epic batte with the Icon of Herobrine, this armor has proven to be truly battle tested.
 
 <details><summary>Recipe</summary>
 
