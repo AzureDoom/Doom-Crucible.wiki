@@ -10,3 +10,5 @@ Argent Energy is the main crafting ingredient in crafting your Doom items. It is
 
 ![](https://i.imgur.com/F8aekkx.png)
 </details>
+
+[<< Previous](https://github.com/AzureDoom/Doom-Crucible/wiki) | [Next >>](Tools)
