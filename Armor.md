@@ -32,7 +32,7 @@ The Armor of the Doom Marine from the first 2 games.
 
 <details><summary>Recipe</summary>
 
-![ClassicHead](https://i.imgur.com/VFkx1Sl.png)![ClassicChest](https://i.imgur.com/fU6BQEJ.png)![ClassicLegs](https://i.imgur.com/GLGGXxI.png)![ClassicBoots](https://i.imgur.com/Uk1eFLO.png)
+![ClassicHead](https://i.imgur.com/VFkx1Sl.png)![ClassicChest](https://i.imgur.com/fU6BQEJ.png)![ClassicLegs](https://i.imgur.com/GLGGXxI.png)![ClassicBoots](https://i.imgur.com/bAfoOlx.png)
 
 </details>
 
