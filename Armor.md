@@ -178,3 +178,5 @@ Only given those that process the will and might of a true Slayer.
 
 ![PhobosHead](https://i.imgur.com/REvNfDh.png)![PhobosChest](https://i.imgur.com/eBeUuvf.png)![PhobosLegs](https://i.imgur.com/kx2dKxK.png)![PhobosBoots](https://i.imgur.com/1l65alC.png)
 </details>
+
+[<< Previous](Weapons)
