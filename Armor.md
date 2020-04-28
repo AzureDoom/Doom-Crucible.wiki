@@ -14,9 +14,9 @@ The Armor fitting only for the slayer.
 
 ![](https://i.imgur.com/NfDiowp.png)
 
-**_"Crafted by the Wretch for the Doom Slayers Conquest of Hell."_**
+**_"Crafted by the Wretch for the Doom Slayers Conquest of the Nether."_**
 
-The Slayers Praetor Armor was crafted in during his time in Hell, where he earned the title The Doom Slayer.
+The Slayers Praetor Armor was crafted in during his time in the Nether, where he earned the title The Doom Slayer.
 
 <details><summary>Recipe</summary>
 
@@ -79,7 +79,7 @@ The Armor fitting only for the slayer.
 
 ![](https://i.imgur.com/GLVSuKo.png)
 
-**_"Built from the bodies of the fallen Hell spawn around you."_**
+**_"Built from the bodies of the fallen Nether spawn around you."_**
 
 This Armor burns with the power of the Demons you have slaughtered.
 
