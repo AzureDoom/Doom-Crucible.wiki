@@ -41,3 +41,5 @@
 
 ![](https://i.imgur.com/qXJVRXr.png)
 </details>
+
+[<< Previous](Argent-Energy) | [Next >>](Weapons)
