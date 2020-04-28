@@ -62,3 +62,5 @@ The Marauder Argent Axe was wield by the Marauders in their war against the Slay
 
 ![](https://i.imgur.com/Gr3NgV2.png)
 </details>
+
+[<< Previous](Tools) | [Next >>](Armor)
