@@ -1,6 +1,6 @@
 ### Doom Armor
 
-![](https://i.imgur.com/fwkvZPC.png)
+![](https://i.imgur.com/4q1y78o.png)
 
 **_"The armor fitting a Demon slayer."_**
 
@@ -12,7 +12,7 @@ The Armor fitting only for the slayer.
 
 ### Praetor Armor
 
-![](https://i.imgur.com/NfDiowp.png)
+![](https://i.imgur.com/nDj5E60.png)
 
 **_"Crafted by the Wretch for the Doom Slayers Conquest of the Nether."_**
 
@@ -24,7 +24,7 @@ The Slayers Praetor Armor was crafted in during his time in the Nether, where he
 
 ### Classic Doom Armor
 
-![](https://i.imgur.com/CJoqJuC.png)
+![](https://i.imgur.com/nMPVwY5.png)
 
 **_"The armor of a time long since past."_**
 
@@ -38,7 +38,7 @@ The Armor of the Doom Marine from the first 2 games.
 
 ### Astro Doom Armor
 
-![](https://i.imgur.com/AtXVkI4.png)
+![](https://i.imgur.com/cwuLpDO.png)
 
 **_"This armor is brimming with the power."_**
 
@@ -51,7 +51,7 @@ This armor is brimming with the power that you unlocked in your travels.
 
 ### Crimson Doom Armor
 
-![](https://i.imgur.com/cXHQMqp.png)
+![](https://i.imgur.com/6UQD314.png)
 
 **_"You are one with your past and your rage is red hot now."_**
 
@@ -64,7 +64,7 @@ Fulled with the full memories of your past, your rage is burning hot.
 
 ### Midnight Doom Armor
 
-![](https://i.imgur.com/hUAMGRG.png)
+![](https://i.imgur.com/rYIky9C.png)
 
 **_"You are covered in the ashes of the great Icon of Herobrine."_**
 
@@ -77,7 +77,7 @@ After an epic batte with the Icon of Herobrine, this armor has proven to be trul
 
 ### Demonic Doom Armor
 
-![](https://i.imgur.com/GLVSuKo.png)
+![](https://i.imgur.com/IBxNggR.png)
 
 **_"Built from the bodies of the fallen Nether spawn around you."_**
 
@@ -90,7 +90,7 @@ This Armor burns with the power of the Demons you have slaughtered.
 
 ### Sentinel Doom Armor
 
-![](https://i.imgur.com/ls7w8Zz.png)
+![](https://i.imgur.com/CLyhMNt.png)
 
 **_"From the time of the Night Sentinels."_**
 
@@ -103,7 +103,7 @@ This Armor was forged by the Night Sentinels for the Doom Slayer.
 
 ### Ember Doom Armor
 
-![](https://i.imgur.com/JZf1I1b.png)
+![](https://i.imgur.com/4imd6C1.png)
 
 **_"Your rage burns everything."_**
 
@@ -116,7 +116,7 @@ This Armor burns like your eternal fury.
 
 ### Zombie Doom Armor
 
-![](https://i.imgur.com/R4uzrkJ.png)
+![](https://i.imgur.com/LHIZApW.png)
 
 **_"Even Death can not hold back the Slayer."_**
 
@@ -129,7 +129,7 @@ Not even death will stop the Slayer.
 
 ### Doomicorn Doom Armor
 
-![](https://i.imgur.com/KMVQhl1.png)
+![](https://i.imgur.com/2KcuqQd.png)
 
 **_"My Little Doom Slayer, Anger is Magic."_**
 
@@ -142,7 +142,7 @@ Gallop into battle as the DOOMicorn.
 
 ### Nightmare Doom Armor
 
-![](https://i.imgur.com/9XX8WAx.png)
+![](https://i.imgur.com/iQmNeeh.png)
 
 **_"My Little Doom Slayer, Anger is Magic."_**
 
@@ -155,7 +155,7 @@ The dark and twisted version of the DOOMicorn.
 
 ### Purple Pony Doom Armor
 
-![](https://i.imgur.com/ydb7qjv.png)
+![](https://i.imgur.com/O7RVTlD.png)
 
 **_"My Little Doom Slayer, Anger is Magic."_**
 
@@ -168,7 +168,7 @@ A purple version of the DOOMicorn.
 
 ### Phobos Doom Armor
 
-![](https://i.imgur.com/JXDfoHn.png)
+![](https://i.imgur.com/i9TVE6L.png)
 
 **_"Only given those that process the will and might of a true Slayer."_**
 
