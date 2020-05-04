@@ -9,6 +9,17 @@
 ![](https://i.imgur.com/RINAz7A.png)
 </details>
 
+### Super Shotgun
+
+![Super Shotgun](https://i.imgur.com/YJkXGmL.png)
+
+"When 1 barrel wasn't enough, you add another"
+
+<details><summary>Recipe</summary>
+
+![](https://i.imgur.com/krW5TNF.png)
+</details>
+
 ### Expired Crucible Sword
 
 ![CrucibleClosed](https://i.imgur.com/nZs959s.png)
