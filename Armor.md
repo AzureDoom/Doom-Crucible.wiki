@@ -36,6 +36,48 @@ The Armor of the Doom Marine from the first 2 games.
 
 </details>
 
+### Classic Red Armor
+
+![](https://i.imgur.com/iWvo15v.png)
+
+**_"The armor of a time long since past."_**
+
+The Armor of the Doom Marine from the first 2 games, this time in Red. Uses the same Helmet and boots as the classic. 
+
+<details><summary>Recipe</summary>
+
+![ClassicRedChest](https://i.imgur.com/HUiJhxs.png)![ClassicRedLegs](https://i.imgur.com/UOCtnQm.png)
+
+</details>
+
+### Classic Black Armor
+
+![](https://i.imgur.com/ytIvDLw.png)
+
+**_"The armor of a time long since past."_**
+
+The Armor of the Doom Marine from the first 2 games, this time in Black. Uses the same Helmet and boots as the classic. 
+
+<details><summary>Recipe</summary>
+
+![ClassicBlackChest](https://i.imgur.com/ACEU5ez.png)![ClassicBlackLegs](https://i.imgur.com/t41dubS.png)
+
+</details>
+
+### Classic Bronze Armor
+
+![](https://i.imgur.com/vAuuXz5.png)
+
+**_"The armor of a time long since past."_**
+
+The Armor of the Doom Marine from the first 2 games, this time in Bronze. Uses the same Helmet and boots as the classic. 
+
+<details><summary>Recipe</summary>
+
+![ClassicBronzeChest](https://i.imgur.com/rFjq7r5.png)![ClassicBronzeLegs](https://i.imgur.com/zcwbNli.png)
+
+</details>
+
 ### Astro Doom Armor
 
 ![](https://i.imgur.com/cwuLpDO.png)
