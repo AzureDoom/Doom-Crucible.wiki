@@ -9,6 +9,17 @@
 ![](https://i.imgur.com/RINAz7A.png)
 </details>
 
+### Combat Shotgun
+
+![CombatShotgun](https://i.imgur.com/ufpB1ol.png)
+
+"For when you need a Get out of Nether card."
+
+<details><summary>Recipe</summary>
+
+![](https://i.imgur.com/QS9gCz3.png)
+</details>
+
 ### Super Shotgun
 
 ![Super Shotgun](https://i.imgur.com/YJkXGmL.png)
