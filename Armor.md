@@ -78,6 +78,18 @@ The Armor of the Doom Marine from the first 2 games, this time in Bronze. Uses t
 
 </details>
 
+### 25th Anniversary Armor
+
+![](https://i.imgur.com/noVdCIM.png)
+
+**_"The armor fitting a Demon slayer."_**
+
+The Armor fitting only for the slayer, killing Demons for 25 years.
+
+<details><summary>Recipe</summary>
+
+![DoomHead](https://i.imgur.com/hBHSeNg.png)![DoomChest](https://i.imgur.com/nlyHZO6.png)![DoomLegs](https://i.imgur.com/S2jT9gs.png)![DoomBoots](https://i.imgur.com/KDLZVkZ.png)</details>
+
 ### Astro Doom Armor
 
 ![](https://i.imgur.com/cwuLpDO.png)
