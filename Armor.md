@@ -221,4 +221,17 @@ Only given those that process the will and might of a true Slayer.
 ![PhobosHead](https://i.imgur.com/REvNfDh.png)![PhobosChest](https://i.imgur.com/eBeUuvf.png)![PhobosLegs](https://i.imgur.com/kx2dKxK.png)![PhobosBoots](https://i.imgur.com/1l65alC.png)
 </details>
 
+### Gold Doom Armor
+
+![](https://i.imgur.com/2GoaW01.png)
+
+**_"You are a Master Slayer."_**
+
+Only given those that process the will and might of a Master Slayer.
+
+<details><summary>Recipe</summary>
+
+![GoldHead](https://i.imgur.com/NV15wmn.png)![GoldChest](https://i.imgur.com/wb3Qgi4.png)![GoldLegs](https://i.imgur.com/9rMKzvS.png)![GoldBoots](https://i.imgur.com/GQIAwQY.png)
+</details>
+
 [<< Previous](Weapons)
