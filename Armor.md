@@ -246,4 +246,18 @@ Only given those that process the will and might of a Master Slayer.
 ![GoldHead](https://i.imgur.com/NV15wmn.png)![GoldChest](https://i.imgur.com/wb3Qgi4.png)![GoldLegs](https://i.imgur.com/9rMKzvS.png)![GoldBoots](https://i.imgur.com/GQIAwQY.png)
 </details>
 
+### Mullet Doom Armor
+
+![](https://i.imgur.com/LShWKBd.png) ![](https://i.imgur.com/UlC3FXa.png) ![](https://i.imgur.com/ob2Cn4q.png)
+
+**_"Business in the front, destruction in the back."_**
+
+The Armor fitting only for the slayer that has a magical hair style and a 6 pack to slam before slaying Demons of the Nether.
+
+<details><summary>Recipe</summary>
+
+![DoomHead](https://i.imgur.com/uTcwMRY.png)
+![DoomChest](https://i.imgur.com/F8HsnlQ.png) ![DoomChest](https://i.imgur.com/AZnB4Sd.png) ![DoomChest](https://i.imgur.com/CJNGSBN.png)
+![DoomLegs](https://i.imgur.com/WlAGBUT.png)![DoomBoots](https://i.imgur.com/Xz4VAlc.png)</details>
+
 [<< Previous](Weapons)
