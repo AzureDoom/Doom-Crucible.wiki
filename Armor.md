@@ -260,4 +260,4 @@ The Armor fitting only for the slayer that has a magical hair style and a 6 pack
 ![DoomChest](https://i.imgur.com/F8HsnlQ.png) ![DoomChest](https://i.imgur.com/AZnB4Sd.png) ![DoomChest](https://i.imgur.com/CJNGSBN.png)
 ![DoomLegs](https://i.imgur.com/WlAGBUT.png)![DoomBoots](https://i.imgur.com/Xz4VAlc.png)</details>
 
-[<< Previous](Weapons)
+[<< Previous](Weapons) | [Next >>](Mobs)
