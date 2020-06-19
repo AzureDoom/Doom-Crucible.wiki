@@ -16,9 +16,21 @@
 
 **_"They float in the air, belch fire, and boast one Nether of a big mouth. You're toast if you get too close to these monstrosities."_**
 
-### Imp
+### Chaingunner
 
-![](https://i.imgur.com/GS1vwI0.png)
+![](https://i.imgur.com/uHa8U3D.png)
+
+**_"Geeze, weren't shotgun zombies bad enough? At least when you fade these jerks you get a cool chaingun."_**
+
+### Hell Knight
+
+![](https://i.imgur.com/3aXqxRi.png)
+
+**_"Slightly easier to kill than our friend the Baron, but appear in larger numbers."_**
+
+### Imp/Imp 2016
+
+![](https://i.imgur.com/GS1vwI0.png) ![](https://i.imgur.com/k3GVIel.png)
 
 **_"The most common of the Nether spawn."_**
 
@@ -34,11 +46,29 @@
 
 **_"The Mancubus, hulking behemoth of the Nether world."_**
 
+### Marauder
+
+![](https://i.imgur.com/JAPpt6a.png)
+
+**_"You were never one of us. You were nothing but a usurper, a false idol. My eyes have been opened. Let me help you to see."_**
+
+### Pain Elemental
+
+![](hhttps://i.imgur.com/CanIsWN.png)
+
+**_"What a name. And what a guy. Killing him is almost as bad as letting him live."_**
+
 ### Pinky
 
 ![](https://i.imgur.com/1oVydpA.png)
 
 **_"Don't get too close or they'll rip your fraggin' head off."_**
+
+### Shotgun guy
+
+![](https://i.imgur.com/4aukMsg.png)
+
+**_"Same as the Former Humans, but much meaner, and tougher. These walking shotguns provide you with a few extra holes if you're not careful!"_**
 
 ### Spiderdemon
 
