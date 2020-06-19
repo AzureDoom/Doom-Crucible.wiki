@@ -131,7 +131,7 @@ After an epic batte with the Icon of Herobrine, this armor has proven to be trul
 
 ### Demonic Doom Armor
 
-![](https://i.imgur.com/IBxNggR.png)
+![](https://i.imgur.com/5aKbW1E.png)
 
 **_"Built from the bodies of the fallen Nether spawn around you."_**
 
@@ -183,7 +183,7 @@ Not even death will stop the Slayer.
 
 ### Doomicorn Doom Armor
 
-![](https://i.imgur.com/2KcuqQd.png)
+![](https://i.imgur.com/TyHF40Q.png)
 
 **_"My Little Doom Slayer, Anger is Magic."_**
 
@@ -196,7 +196,7 @@ Gallop into battle as the DOOMicorn.
 
 ### Nightmare Doom Armor
 
-![](https://i.imgur.com/iQmNeeh.png)
+![](https://i.imgur.com/1tz6KLd.png)
 
 **_"My Little Doom Slayer, Anger is Magic."_**
 
@@ -209,7 +209,7 @@ The dark and twisted version of the DOOMicorn.
 
 ### Purple Pony Doom Armor
 
-![](https://i.imgur.com/O7RVTlD.png)
+![](https://i.imgur.com/EuICaej.png)
 
 **_"My Little Doom Slayer, Anger is Magic."_**
 
