@@ -80,7 +80,7 @@ The Armor of the Doom Marine from the first 2 games, this time in Bronze. Uses t
 
 ### 25th Anniversary Armor
 
-![](https://i.imgur.com/noVdCIM.png)
+![](https://i.imgur.com/YZEVHbx.png)
 
 **_"The armor fitting a Demon slayer."_**
 
@@ -131,7 +131,7 @@ After an epic batte with the Icon of Herobrine, this armor has proven to be trul
 
 ### Demonic Doom Armor
 
-![](https://i.imgur.com/5aKbW1E.png)
+![](https://i.imgur.com/GQxoAU2.png)
 
 **_"Built from the bodies of the fallen Nether spawn around you."_**
 
@@ -144,7 +144,7 @@ This Armor burns with the power of the Demons you have slaughtered.
 
 ### Sentinel Doom Armor
 
-![](https://i.imgur.com/CLyhMNt.png)
+![](https://i.imgur.com/usGJjqR.png)
 
 **_"From the time of the Night Sentinels."_**
 
@@ -157,7 +157,7 @@ This Armor was forged by the Night Sentinels for the Doom Slayer.
 
 ### Ember Doom Armor
 
-![](https://i.imgur.com/4imd6C1.png)
+![](https://i.imgur.com/5aKbW1E.png)
 
 **_"Your rage burns everything."_**
 
@@ -170,7 +170,7 @@ This Armor burns like your eternal fury.
 
 ### Zombie Doom Armor
 
-![](https://i.imgur.com/LHIZApW.png)
+![](https://i.imgur.com/oJHiiXn.png)
 
 **_"Even Death can not hold back the Slayer."_**
 
