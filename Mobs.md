@@ -78,7 +78,7 @@
 
 ### Revenant
 
-![](https://i.imgur.com/nFWbBLX.png)
+![](https://i.imgur.com/ORgDXfK.png)
 
 **_"Apparently when a demon dies, they pick him up, dust him off, wire him some combat gear, and send him back into battle. No rest for the wicked, eh? You wish your missiles did what his can do."_**
 
