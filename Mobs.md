@@ -16,12 +16,6 @@
 
 **_"They float in the air, belch fire, and boast one Nether of a big mouth. You're toast if you get too close to these monstrosities."_**
 
-### Cyberdemon
-
-![](https://i.imgur.com/nFWbBLX.png)
-
-**_"Half unfeeling machine, half raging devil. This walking nightmare has a 2 rocket launchers for an arms and will definitely reach out and touch you. Make sure you're loaded for bear before you take on this guy."_**
-
 ### Imp
 
 ![](https://i.imgur.com/GS1vwI0.png)
@@ -51,6 +45,13 @@
 ![](https://i.imgur.com/jvAvMAc.png)
 
 **_"They are the small offspring of the Spider Demon. They are nastier offensively, but they can't stand the same level of damage as their daddy before going legs up"_**
+
+### Revenant
+
+![](https://i.imgur.com/nFWbBLX.png)
+
+**_"Apparently when a demon dies, they pick him up, dust him off, wire him some combat gear, and send him back into battle. No rest for the wicked, eh? You wish your missiles did what his can do."_**
+
 
 ### Zombie Soldier
 
