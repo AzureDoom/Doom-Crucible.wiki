@@ -129,6 +129,17 @@ After an epic batte with the Icon of Herobrine, this armor has proven to be trul
 ![MidnightHead](https://i.imgur.com/MJna3gc.png)![MidnightChest](https://i.imgur.com/7Wz6Rw4.png)![MidnightLegs](https://i.imgur.com/9kklZu6.png)![MidnightBoots](https://i.imgur.com/FvI675c.png)
 </details>
 
+### Bronze Doom Armor
+
+![](https://i.imgur.com/UxcrKe4.png)
+
+Not much is known about this Armor.
+
+<details><summary>Recipe</summary>
+
+![BronzeHead](https://i.imgur.com/JarilfF.png)![BronzeChest](https://i.imgur.com/CxgbtkZ.png)![BronzeLegs](https://i.imgur.com/JeO5ivp.png)![BronzeBoots](https://i.imgur.com/I5K1zOJ.png)
+</details>
+
 ### Demonic Doom Armor
 
 ![](https://i.imgur.com/GQxoAU2.png)
@@ -222,7 +233,7 @@ A purple version of the DOOMicorn.
 
 ### Phobos Doom Armor
 
-![](https://i.imgur.com/i9TVE6L.png)
+![](https://i.imgur.com/cDbfmmT.png)
 
 **_"Only given those that process the will and might of a true Slayer."_**
 
@@ -235,7 +246,7 @@ Only given those that process the will and might of a true Slayer.
 
 ### Gold Doom Armor
 
-![](https://i.imgur.com/2GoaW01.png)
+![](https://i.imgur.com/SdK3fqA.png)
 
 **_"You are a Master Slayer."_**
 
@@ -259,5 +270,40 @@ The Armor fitting only for the slayer that has a magical hair style and a 6 pack
 ![DoomHead](https://i.imgur.com/uTcwMRY.png)
 ![DoomChest](https://i.imgur.com/F8HsnlQ.png) ![DoomChest](https://i.imgur.com/AZnB4Sd.png) ![DoomChest](https://i.imgur.com/CJNGSBN.png)
 ![DoomLegs](https://i.imgur.com/WlAGBUT.png)![DoomBoots](https://i.imgur.com/Xz4VAlc.png)</details>
+
+### TV Painter Doom Armor
+
+![](https://i.imgur.com/P65wY5D.png)
+
+**_"The Joy of Slaying."_**
+
+Doom Ross, enough said? Go paint a little tree with some Nether blood!
+
+<details><summary>Recipe</summary>
+
+![TVPainterHead](https://i.imgur.com/pzSzHH6.png)![TVPainterChest](https://i.imgur.com/8Ne5oyL.png)![TVPainterLegs](https://i.imgur.com/bm4aMKa.png)![TVPainterBoots](https://i.imgur.com/06Ose9F.png)
+</details>
+
+### Maykr Doom Armor
+
+![]()
+
+Built from the shells of the fallen Aether inhabitants.
+
+<details><summary>Recipe</summary>
+
+![MakyrHead](https://i.imgur.com/tCgp2dt.png)![MakyrChest](https://i.imgur.com/VhACWio.png)![MakyrLegs](https://i.imgur.com/ertTCLn.png)![BronzeBoots](https://i.imgur.com/PiTh3pr.png)
+</details>
+
+### Cultist Doom Armor
+
+![]()
+
+Created from salvaged Cultist tech.
+
+<details><summary>Recipe</summary>
+
+![CultistHead](https://i.imgur.com/KSb4ca7.png)![CultistChest](https://i.imgur.com/SAZtsqp.png)![CultistLegs](https://i.imgur.com/u4e7k2i.png)![CultistBoots](https://i.imgur.com/zm7g3qO.png)
+</details>
 
 [<< Previous](Weapons) | [Next >>](Mobs)
