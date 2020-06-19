@@ -1,6 +1,6 @@
 ### Doom Armor
 
-![](https://i.imgur.com/4q1y78o.png)
+![](https://i.imgur.com/VzaLtXI.png)
 
 **_"The armor fitting a Demon slayer."_**
 
@@ -12,7 +12,7 @@ The Armor fitting only for the slayer.
 
 ### Praetor Armor
 
-![](https://i.imgur.com/nDj5E60.png)
+![](https://i.imgur.com/y4k1Y7s.png)
 
 **_"Crafted by the Wretch for the Doom Slayers Conquest of the Nether."_**
 
@@ -24,7 +24,7 @@ The Slayers Praetor Armor was crafted in during his time in the Nether, where he
 
 ### Classic Doom Armor
 
-![](https://i.imgur.com/nMPVwY5.png)
+![](https://i.imgur.com/VUF1sQx.png)
 
 **_"The armor of a time long since past."_**
 
@@ -38,7 +38,7 @@ The Armor of the Doom Marine from the first 2 games.
 
 ### Classic Red Armor
 
-![](https://i.imgur.com/iWvo15v.png)
+![](https://i.imgur.com/V0nvShG.png)
 
 **_"The armor of a time long since past."_**
 
@@ -50,13 +50,13 @@ The Armor of the Doom Marine from the first 2 games, this time in Red. Uses the 
 
 </details>
 
-### Classic Black Armor
+### Classic Indigo Armor
 
-![](https://i.imgur.com/ytIvDLw.png)
+![](https://i.imgur.com/F1a19S4.png)
 
 **_"The armor of a time long since past."_**
 
-The Armor of the Doom Marine from the first 2 games, this time in Black. Uses the same Helmet and boots as the classic. 
+The Armor of the Doom Marine from the first 2 games, this time in Indigo. Uses the same Helmet and boots as the classic. 
 
 <details><summary>Recipe</summary>
 
@@ -66,7 +66,7 @@ The Armor of the Doom Marine from the first 2 games, this time in Black. Uses th
 
 ### Classic Bronze Armor
 
-![](https://i.imgur.com/vAuuXz5.png)
+![](https://i.imgur.com/gqCMi81.png)
 
 **_"The armor of a time long since past."_**
 
@@ -92,7 +92,7 @@ The Armor fitting only for the slayer, killing Demons for 25 years.
 
 ### Astro Doom Armor
 
-![](https://i.imgur.com/cwuLpDO.png)
+![](https://i.imgur.com/qa44Wer.png)
 
 **_"This armor is brimming with the power."_**
 
@@ -105,7 +105,7 @@ This armor is brimming with the power that you unlocked in your travels.
 
 ### Crimson Doom Armor
 
-![](https://i.imgur.com/6UQD314.png)
+![](https://i.imgur.com/9NEF0Wj.png)
 
 **_"You are one with your past and your rage is red hot now."_**
 
@@ -118,7 +118,7 @@ Fulled with the full memories of your past, your rage is burning hot.
 
 ### Midnight Doom Armor
 
-![](https://i.imgur.com/rYIky9C.png)
+![](https://i.imgur.com/KQVxh0N.png)
 
 **_"You are covered in the ashes of the great Icon of Herobrine."_**
 
