@@ -297,7 +297,7 @@ Built from the shells of the fallen Aether inhabitants.
 
 ### Cultist Doom Armor
 
-![]()
+![](https://i.imgur.com/0NgzEdx.png)
 
 Created from salvaged Cultist tech.
 
