@@ -22,9 +22,9 @@
 
 **_"Geeze, weren't shotgun zombies bad enough? At least when you fade these jerks you get a cool chaingun."_**
 
-### Cyberdemon
+### Cyberdemon/Cyberdemon 2016
 
-![](https://i.imgur.com/RqnFVIi.png)
+![](https://i.imgur.com/RqnFVIi.png) ![](https://i.imgur.com/LCdxTyX.png)
 
 **_"Half unfeeling machine, half raging horned devil. This walking nightmare has a rocket launcher for an arm and will definitely reach out and touch you. Make sure you're loaded for bear before you take on this guy."_**
 
@@ -90,7 +90,7 @@
 
 ### Unwilling
 
-![]()
+![](https://i.imgur.com/elTCTSg.png)
 
 **_"The Unwilling are fully transformed Possessed that have been transported to the Nether to serve as shrine worshipers, slave labor for higher level demons, or cannon fodder for battle within the Nether."_**
 
