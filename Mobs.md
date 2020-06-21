@@ -88,6 +88,11 @@
 
 **_"Apparently when a demon dies, they pick him up, dust him off, wire him some combat gear, and send him back into battle. No rest for the wicked, eh? You wish your missiles did what his can do."_**
 
+### Unwilling
+
+![]()
+
+**_"The Unwilling are fully transformed Possessed that have been transported to the Nether to serve as shrine worshipers, slave labor for higher level demons, or cannon fodder for battle within the Nether."_**
 
 ### Zombie Soldier
 
