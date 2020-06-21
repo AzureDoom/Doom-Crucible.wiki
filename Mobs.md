@@ -22,6 +22,12 @@
 
 **_"Geeze, weren't shotgun zombies bad enough? At least when you fade these jerks you get a cool chaingun."_**
 
+### Cyberdemon
+
+![](https://i.imgur.com/RqnFVIi.png)
+
+**_"Half unfeeling machine, half raging horned devil. This walking nightmare has a rocket launcher for an arm and will definitely reach out and touch you. Make sure you're loaded for bear before you take on this guy."_**
+
 ### Hell Knight
 
 ![](https://i.imgur.com/3aXqxRi.png)
