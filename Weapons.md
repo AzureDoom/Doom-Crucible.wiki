@@ -1,6 +1,6 @@
 ### Argent Sword
 
-![ArgentSword](https://i.imgur.com/t8n0eFQ.png)
+![ArgentSword](https://i.imgur.com/rHzjzoL.png)
 
 "Powered by Argent Energy"
 
@@ -9,31 +9,9 @@
 ![](https://i.imgur.com/RINAz7A.png)
 </details>
 
-### Combat Shotgun
-
-![CombatShotgun](https://i.imgur.com/ufpB1ol.png)
-
-"For when you need a Get out of Nether card."
-
-<details><summary>Recipe</summary>
-
-![](https://i.imgur.com/QS9gCz3.png)
-</details>
-
-### Super Shotgun
-
-![Super Shotgun](https://i.imgur.com/YJkXGmL.png)
-
-"When 1 barrel wasn't enough, you add another"
-
-<details><summary>Recipe</summary>
-
-![](https://i.imgur.com/krW5TNF.png)
-</details>
-
 ### Expired Crucible Sword
 
-![CrucibleClosed](https://i.imgur.com/nZs959s.png)
+![CrucibleClosed](https://i.imgur.com/y9UtvaP.png)
 
 **_"Expired but holds tremendous potential."_**
 
@@ -46,7 +24,7 @@ This blade is expired. It is powered by Argent and the metals of the Nether to g
 
 ### Crucible Sword
 
-![CrucibleOpen](https://i.imgur.com/KqUECkM.png)
+![CrucibleOpen](https://i.imgur.com/LxjDCmN.png)
 
 **_"The Crucible Sword of the Doom slayer."_**
 
@@ -59,7 +37,7 @@ This blade was crafted for the Doom Slayer and is the only weapon that can kill 
 
 ### Expired Marauder Argent Axe
 
-![MarauderArgentAxeClosed](https://i.imgur.com/33gesUF.png)
+![MarauderArgentAxeClosed](https://i.imgur.com/mSnjrcQ.png)
 
 **_"Expired but holds tremendous potential."_**
 
@@ -72,7 +50,7 @@ This Marauder Argent Axe is expired. It is powered by Argent and the metals of t
 
 ### Marauder Argent Axe
 
-![AxeOpen](https://i.imgur.com/NgxkkjO.png)
+![AxeOpen](https://i.imgur.com/ZHy19sr.png)
 
 **_"The Marauder Argent Axe of the corrupted Night Sentinels given the title of Marauder."_**
 
@@ -84,5 +62,51 @@ The Marauder Argent Axe was wield by the Marauders in their war against the Slay
 
 ![](https://i.imgur.com/Gr3NgV2.png)
 </details>
+
+### Pistol
+
+![Chaingun](https://i.imgur.com/nhNUkFc.png)
+
+"Point and click, simple enough?"
+
+### Chaingun
+
+![Chaingun](https://i.imgur.com/2TSpk8A.png)
+
+"When one bullet doesn't work."
+
+### Ballista
+
+![Ballista]()
+
+"See that demon over there? What demon."
+
+### Combat Shotgun
+
+![CombatShotgun](https://i.imgur.com/4ULyXHA.png)
+
+"For when you need a Get out of Nether card."
+
+<details><summary>Recipe</summary>
+
+![](https://i.imgur.com/QS9gCz3.png)
+</details>
+
+### Super Shotgun
+
+![Super Shotgun](https://i.imgur.com/nS5PUaA.png)
+
+"When 1 barrel wasn't enough, you add another"
+
+<details><summary>Recipe</summary>
+
+![](https://i.imgur.com/krW5TNF.png)
+</details>
+
+### BFG
+
+![BFG]()
+
+"Not Finished Yet"
 
 [<< Previous](Tools) | [Next >>](Armor)
