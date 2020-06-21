@@ -18,7 +18,7 @@
 
 ### Chaingunner
 
-![](https://i.imgur.com/uHa8U3D.png)
+![](https://i.imgur.com/6vLRVJY.png)
 
 **_"Geeze, weren't shotgun zombies bad enough? At least when you fade these jerks you get a cool chaingun."_**
 
@@ -36,7 +36,7 @@
 
 ### Lost Soul
 
-![](https://i.imgur.com/rHAtaCm.png)
+![](https://i.imgur.com/iRVBt7F.png)
 
 **_"Dumb. Tough. Flies. On fire. 'Nuff said."_**
 
@@ -48,7 +48,7 @@
 
 ### Marauder
 
-![](https://i.imgur.com/JAPpt6a.png)
+![](https://i.imgur.com/uMt3fye.png)
 
 **_"You were never one of us. You were nothing but a usurper, a false idol. My eyes have been opened. Let me help you to see."_**
 
@@ -66,7 +66,7 @@
 
 ### Shotgun guy
 
-![](https://i.imgur.com/4aukMsg.png)
+![](https://i.imgur.com/rCs80dn.png)
 
 **_"Same as the Former Humans, but much meaner, and tougher. These walking shotguns provide you with a few extra holes if you're not careful!"_**
 
@@ -85,7 +85,7 @@
 
 ### Zombie Soldier
 
-![](https://i.imgur.com/lsW3NtY.png)
+![](https://i.imgur.com/2ALU0uF.png)
 
 **_"Just a few days ago, you were probably swapping war stories with one of these guys. Now it's time to swap some lead upside their head."_**
 
