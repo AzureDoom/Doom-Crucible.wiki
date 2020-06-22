@@ -286,7 +286,7 @@ Doom Ross, enough said? Go paint a little tree with some Nether blood!
 
 ### Maykr Doom Armor
 
-![]()
+![](https://i.imgur.com/I3KBWil.png)
 
 Built from the shells of the fallen Aether inhabitants.
 
