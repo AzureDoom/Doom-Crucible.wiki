@@ -106,12 +106,6 @@
 
 **_"The Unwilling are fully transformed Possessed that have been transported to the Nether to serve as shrine worshipers, slave labor for higher level demons, or cannon fodder for battle within the Nether."_**
 
-### Unwilling
-
-![](https://i.imgur.com/Hc3WEzL.png)
-
-**_"Fully transformed Possessed that have been transported to Hell to serve as shrine worshippers, slave labor for higher level demons, or cannon fodder for battle within hell."_**
-
 ### Zombie Soldier
 
 ![](https://i.imgur.com/2ALU0uF.png)
