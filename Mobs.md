@@ -70,6 +70,18 @@
 
 **_"Don't get too close or they'll rip your fraggin' head off."_**
 
+### Possessed Scientist
+
+![](https://i.imgur.com/todd03z.png)
+
+**_"UAC Scientist that has been transformed into a Demon."_**
+
+### Possessed Soldier
+
+![](https://i.imgur.com/62n1WuB.png)
+
+**_"UAC Solider that has been transformed into a Demon."_**
+
 ### Shotgun guy
 
 ![](https://i.imgur.com/rCs80dn.png)
@@ -94,11 +106,16 @@
 
 **_"The Unwilling are fully transformed Possessed that have been transported to the Nether to serve as shrine worshipers, slave labor for higher level demons, or cannon fodder for battle within the Nether."_**
 
+### Unwilling
+
+![](https://i.imgur.com/Hc3WEzL.png)
+
+**_"Fully transformed Possessed that have been transported to Hell to serve as shrine worshippers, slave labor for higher level demons, or cannon fodder for battle within hell."_**
+
 ### Zombie Soldier
 
 ![](https://i.imgur.com/2ALU0uF.png)
 
 **_"Just a few days ago, you were probably swapping war stories with one of these guys. Now it's time to swap some lead upside their head."_**
-
 
 [<< Previous](Armor) 
