@@ -108,7 +108,7 @@
 
 ### Zombie Soldier
 
-![](https://i.imgur.com/2ALU0uF.png)
+![](https://i.imgur.com/W9Uougu.png)
 
 **_"Just a few days ago, you were probably swapping war stories with one of these guys. Now it's time to swap some lead upside their head."_**
 
